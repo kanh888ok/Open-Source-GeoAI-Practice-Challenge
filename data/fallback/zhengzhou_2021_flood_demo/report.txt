@@ -1,0 +1,9 @@
+案例：Zhengzhou 2021 flood demo tile
+事件：2021 Henan Zhengzhou extreme rainfall flood
+研究区：Synthetic 5.12 km x 5.12 km tile centered near Zhengzhou, China
+时间：灾前 2021-07-13，灾后 2021-07-28
+方法：MNDWI + Otsu，灾前阈值 0.0586，灾后阈值 0.0742
+检测到新增水体面积 2.4354 km²，占研究区 9.29%。
+变化等级：高（大范围洪涝，建议紧急响应）。
+多方法敏感性：阈值敏感，面积差异比例 50.03%。
+局限性：当前样例是可运行演示数据，不替代最终真实 Sentinel-2 下载结果；阈值法可能受云、阴影、建筑物高反射和泥沙水体影响；最终提交应替换为 Copernicus Data Space 或 Google Earth Engine 导出的真实影像。

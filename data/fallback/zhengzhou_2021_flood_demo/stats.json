@@ -1,0 +1,49 @@
+{
+  "case_name": "Zhengzhou 2021 flood demo tile",
+  "event": "2021 Henan Zhengzhou extreme rainfall flood",
+  "aoi": "Synthetic 5.12 km x 5.12 km tile centered near Zhengzhou, China",
+  "before_date": "2021-07-13",
+  "after_date": "2021-07-28",
+  "method": "MNDWI + Otsu",
+  "index": "MNDWI",
+  "before_threshold": 0.0586,
+  "after_threshold": 0.0742,
+  "before_water_area_km2": 1.6466,
+  "after_water_area_km2": 4.082,
+  "new_water_area_km2": 2.4354,
+  "receded_water_area_km2": 0.0,
+  "unchanged_water_pixels": 16466,
+  "aoi_area_km2": 26.2144,
+  "valid_area_km2": 26.2144,
+  "valid_pixel_ratio": 1.0,
+  "change_ratio": 0.0929,
+  "severity": "高",
+  "severity_note": "大范围洪涝，建议紧急响应",
+  "sensitivity_ratio": 0.5003,
+  "sensitivity_note": "阈值敏感",
+  "method_comparison": {
+    "NDWI > 0": {
+      "before_threshold": 0.0,
+      "after_threshold": 0.0,
+      "new_water_area_km2": 2.4354,
+      "change_ratio": 0.0929
+    },
+    "MNDWI > 0": {
+      "before_threshold": 0.0,
+      "after_threshold": 0.0,
+      "new_water_area_km2": 4.8734,
+      "change_ratio": 0.1859
+    },
+    "MNDWI + Otsu": {
+      "before_threshold": 0.0586,
+      "after_threshold": 0.0742,
+      "new_water_area_km2": 2.4354,
+      "change_ratio": 0.0929
+    }
+  },
+  "limitations": [
+    "当前样例是可运行演示数据，不替代最终真实 Sentinel-2 下载结果",
+    "阈值法可能受云、阴影、建筑物高反射和泥沙水体影响",
+    "最终提交应替换为 Copernicus Data Space 或 Google Earth Engine 导出的真实影像"
+  ]
+}

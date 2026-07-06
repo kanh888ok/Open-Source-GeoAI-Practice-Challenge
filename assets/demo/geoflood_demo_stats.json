@@ -1,0 +1,49 @@
+{
+  "case_name": "Zhengzhou 2021 real Sentinel-2 Earth Search COG",
+  "event": "2021 Henan Zhengzhou extreme rainfall flood",
+  "aoi": "Center-window crop from public Sentinel-2 L2A COG tiles intersecting Zhengzhou search bbox",
+  "before_date": "2021-06-11T03:18:21.495000Z",
+  "after_date": "2021-07-31T03:18:22.087000Z",
+  "method": "MNDWI + Otsu",
+  "index": "MNDWI",
+  "before_threshold": -0.2148,
+  "after_threshold": -0.2227,
+  "before_water_area_km2": 10.4876,
+  "after_water_area_km2": 8.5552,
+  "new_water_area_km2": 1.2408,
+  "receded_water_area_km2": 3.1732,
+  "unchanged_water_pixels": 18286,
+  "aoi_area_km2": 26.2144,
+  "valid_area_km2": 22.3748,
+  "valid_pixel_ratio": 0.8535,
+  "change_ratio": 0.0555,
+  "severity": "高",
+  "severity_note": "大范围洪涝，建议紧急响应",
+  "sensitivity_ratio": 0.6813,
+  "sensitivity_note": "阈值敏感",
+  "method_comparison": {
+    "NDWI > 0": {
+      "before_threshold": 0.0,
+      "after_threshold": 0.0,
+      "new_water_area_km2": 0.4884,
+      "change_ratio": 0.0218
+    },
+    "MNDWI > 0": {
+      "before_threshold": 0.0,
+      "after_threshold": 0.0,
+      "new_water_area_km2": 1.5324,
+      "change_ratio": 0.0685
+    },
+    "MNDWI + Otsu": {
+      "before_threshold": -0.2148,
+      "after_threshold": -0.2227,
+      "new_water_area_km2": 1.2408,
+      "change_ratio": 0.0555
+    }
+  },
+  "limitations": [
+    "This real-data case uses a center-window crop from public COG tiles, not a hand-drawn flood AOI.",
+    "The pre-flood scene is selected from an expanded pre-event window to reduce cloud cover; this improves data quality but increases the time gap before the flood event.",
+    "SCL cloud/shadow masking is included where available; residual cloud, haze, shadows, and urban spectral confusion may remain."
+  ]
+}

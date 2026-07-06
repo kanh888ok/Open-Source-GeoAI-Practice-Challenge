@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>GeoFlood-AI Offline Report</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 32px; color: #18212f; line-height: 1.5; }
+    h1, h2 { color: #10233f; }
+    img { max-width: 100%; border: 1px solid #d8dee8; }
+    table { border-collapse: collapse; width: 100%; margin: 16px 0 28px; }
+    th, td { border: 1px solid #d8dee8; padding: 8px 10px; text-align: left; vertical-align: top; }
+    th { background: #f3f6fb; width: 240px; }
+    .note { background: #f7fafc; border-left: 4px solid #3366cc; padding: 12px 16px; }
+    pre { white-space: pre-wrap; background: #f6f8fb; padding: 16px; border: 1px solid #d8dee8; }
+  </style>
+</head>
+<body>
+  <h1>GeoFlood-AI Offline Report</h1>
+  <p class="note">This standalone report summarizes the bundled runnable demo case. The repository also includes scripts for replacing the demo arrays with real Sentinel-2 exports.</p>
+  <h2>Visual Output</h2>
+  <img src="../demo/geoflood_demo_contact_sheet.png" alt="GeoFlood-AI before after change map">
+  <h2>Automatic Report</h2>
+  <pre>案例：Zhengzhou 2021 real Sentinel-2 Earth Search COG
+事件：2021 Henan Zhengzhou extreme rainfall flood
+研究区：Center-window crop from public Sentinel-2 L2A COG tiles intersecting Zhengzhou search bbox
+时间：灾前 2021-06-11T03:18:21.495000Z，灾后 2021-07-31T03:18:22.087000Z
+方法：MNDWI + Otsu，灾前阈值 -0.2148，灾后阈值 -0.2227
+检测到新增水体面积 1.2408 km²，占研究区 5.55%。
+变化等级：高（大范围洪涝，建议紧急响应）。
+多方法敏感性：阈值敏感，面积差异比例 68.13%。
+局限性：This real-data case uses a center-window crop from public COG tiles, not a hand-drawn flood AOI.；The pre-flood scene is selected from an expanded pre-event window to reduce cloud cover; this improves data quality but increases the time gap before the flood event.；SCL cloud/shadow masking is included where available; residual cloud, haze, shadows, and urban spectral confusion may remain.。</pre>
+  <h2>Statistics</h2>
+  <table><tr><th>case_name</th><td>Zhengzhou 2021 real Sentinel-2 Earth Search COG</td></tr>
+<tr><th>event</th><td>2021 Henan Zhengzhou extreme rainfall flood</td></tr>
+<tr><th>aoi</th><td>Center-window crop from public Sentinel-2 L2A COG tiles intersecting Zhengzhou search bbox</td></tr>
+<tr><th>before_date</th><td>2021-06-11T03:18:21.495000Z</td></tr>
+<tr><th>after_date</th><td>2021-07-31T03:18:22.087000Z</td></tr>
+<tr><th>method</th><td>MNDWI + Otsu</td></tr>
+<tr><th>index</th><td>MNDWI</td></tr>
+<tr><th>before_threshold</th><td>-0.2148</td></tr>
+<tr><th>after_threshold</th><td>-0.2227</td></tr>
+<tr><th>before_water_area_km2</th><td>10.4876</td></tr>
+<tr><th>after_water_area_km2</th><td>8.5552</td></tr>
+<tr><th>new_water_area_km2</th><td>1.2408</td></tr>
+<tr><th>receded_water_area_km2</th><td>3.1732</td></tr>
+<tr><th>unchanged_water_pixels</th><td>18286</td></tr>
+<tr><th>aoi_area_km2</th><td>26.2144</td></tr>
+<tr><th>valid_area_km2</th><td>22.3748</td></tr>
+<tr><th>valid_pixel_ratio</th><td>0.8535</td></tr>
+<tr><th>change_ratio</th><td>0.0555</td></tr>
+<tr><th>severity</th><td>高</td></tr>
+<tr><th>severity_note</th><td>大范围洪涝，建议紧急响应</td></tr>
+<tr><th>sensitivity_ratio</th><td>0.6813</td></tr>
+<tr><th>sensitivity_note</th><td>阈值敏感</td></tr>
+<tr><th>limitations</th><td>[&quot;This real-data case uses a center-window crop from public COG tiles, not a hand-drawn flood AOI.&quot;, &quot;The pre-flood scene is selected from an expanded pre-event window to reduce cloud cover; this improves data quality but increases the time gap before the flood event.&quot;, &quot;SCL cloud/shadow masking is included where available; residual cloud, haze, shadows, and urban spectral confusion may remain.&quot;]</td></tr></table>
+  <h2>Method Comparison</h2>
+  <table>
+    <tr><th>Method</th><th>Before threshold</th><th>After threshold</th><th>New water km2</th><th>Ratio</th></tr>
+    <tr><td>NDWI &gt; 0</td><td>0.0</td><td>0.0</td><td>0.4884</td><td>0.0218</td></tr>
+<tr><td>MNDWI &gt; 0</td><td>0.0</td><td>0.0</td><td>1.5324</td><td>0.0685</td></tr>
+<tr><td>MNDWI + Otsu</td><td>-0.2148</td><td>-0.2227</td><td>1.2408</td><td>0.0555</td></tr>
+  </table>
+  <h2>How To Reproduce</h2>
+  <pre>python scripts/generate_sample_data.py
+python app.py
+python scripts/submission_check.py</pre>
+</body>
+</html>

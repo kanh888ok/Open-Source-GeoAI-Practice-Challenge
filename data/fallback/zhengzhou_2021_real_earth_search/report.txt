@@ -1,0 +1,9 @@
+案例：Zhengzhou 2021 real Sentinel-2 Earth Search COG
+事件：2021 Henan Zhengzhou extreme rainfall flood
+研究区：Center-window crop from public Sentinel-2 L2A COG tiles intersecting Zhengzhou search bbox
+时间：灾前 2021-06-11T03:18:21.495000Z，灾后 2021-07-31T03:18:22.087000Z
+方法：MNDWI + Otsu，灾前阈值 -0.2148，灾后阈值 -0.2227
+检测到新增水体面积 1.2408 km²，占研究区 5.55%。
+变化等级：高（大范围洪涝，建议紧急响应）。
+多方法敏感性：阈值敏感，面积差异比例 68.13%。
+局限性：This real-data case uses a center-window crop from public COG tiles, not a hand-drawn flood AOI.；The pre-flood scene is selected from an expanded pre-event window to reduce cloud cover; this improves data quality but increases the time gap before the flood event.；SCL cloud/shadow masking is included where available; residual cloud, haze, shadows, and urban spectral confusion may remain.。

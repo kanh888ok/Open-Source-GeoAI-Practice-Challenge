@@ -1,0 +1,4 @@
+numpy>=1.23
+pillow>=9.5
+matplotlib>=3.7
+gradio>=4.44

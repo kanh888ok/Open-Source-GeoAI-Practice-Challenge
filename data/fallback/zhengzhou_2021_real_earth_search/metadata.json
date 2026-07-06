@@ -1,0 +1,139 @@
+{
+  "case_name": "Zhengzhou 2021 real Sentinel-2 Earth Search COG",
+  "event": "2021 Henan Zhengzhou extreme rainfall flood",
+  "aoi": "Center-window crop from public Sentinel-2 L2A COG tiles intersecting Zhengzhou search bbox",
+  "before_date": "2021-06-11T03:18:21.495000Z",
+  "after_date": "2021-07-31T03:18:22.087000Z",
+  "before_product": "S2B_49SGU_20210611_0_L2A",
+  "after_product": "S2B_49SGU_20210731_0_L2A",
+  "before_cloud_cover": 2.699752,
+  "after_cloud_cover": 1.229177,
+  "before_mgrs_tile": "MGRS-49SGU",
+  "after_mgrs_tile": "MGRS-49SGU",
+  "source": "Element84 Earth Search STAC public Sentinel-2 L2A COG assets",
+  "pixel_size_m": 20.0,
+  "pixel_area_m2": 400.0,
+  "aoi_area_km2": 26.2144,
+  "read_metadata": {
+    "before": {
+      "green_read": {
+        "crs": "EPSG:32649",
+        "source_width": 10980,
+        "source_height": 10980,
+        "window_col_off": 5234.0,
+        "window_row_off": 5234.0,
+        "window_width": 512.0,
+        "window_height": 512.0,
+        "pixel_width_m": 20.0,
+        "pixel_height_m": 20.0
+      },
+      "red_read": {
+        "crs": "EPSG:32649",
+        "source_width": 10980,
+        "source_height": 10980,
+        "window_col_off": 5234.0,
+        "window_row_off": 5234.0,
+        "window_width": 512.0,
+        "window_height": 512.0,
+        "pixel_width_m": 20.0,
+        "pixel_height_m": 20.0
+      },
+      "nir_read": {
+        "crs": "EPSG:32649",
+        "source_width": 10980,
+        "source_height": 10980,
+        "window_col_off": 5234.0,
+        "window_row_off": 5234.0,
+        "window_width": 512.0,
+        "window_height": 512.0,
+        "pixel_width_m": 20.0,
+        "pixel_height_m": 20.0
+      },
+      "swir_read": {
+        "crs": "EPSG:32649",
+        "source_width": 5490,
+        "source_height": 5490,
+        "window_col_off": 2489.0,
+        "window_row_off": 2489.0,
+        "window_width": 512.0,
+        "window_height": 512.0,
+        "pixel_width_m": 40.0,
+        "pixel_height_m": 40.0
+      },
+      "scl_read": {
+        "crs": "EPSG:32649",
+        "source_width": 5490,
+        "source_height": 5490,
+        "window_col_off": 2489.0,
+        "window_row_off": 2489.0,
+        "window_width": 512.0,
+        "window_height": 512.0,
+        "pixel_width_m": 40.0,
+        "pixel_height_m": 40.0
+      }
+    },
+    "after": {
+      "green_read": {
+        "crs": "EPSG:32649",
+        "source_width": 10980,
+        "source_height": 10980,
+        "window_col_off": 5234.0,
+        "window_row_off": 5234.0,
+        "window_width": 512.0,
+        "window_height": 512.0,
+        "pixel_width_m": 20.0,
+        "pixel_height_m": 20.0
+      },
+      "red_read": {
+        "crs": "EPSG:32649",
+        "source_width": 10980,
+        "source_height": 10980,
+        "window_col_off": 5234.0,
+        "window_row_off": 5234.0,
+        "window_width": 512.0,
+        "window_height": 512.0,
+        "pixel_width_m": 20.0,
+        "pixel_height_m": 20.0
+      },
+      "nir_read": {
+        "crs": "EPSG:32649",
+        "source_width": 10980,
+        "source_height": 10980,
+        "window_col_off": 5234.0,
+        "window_row_off": 5234.0,
+        "window_width": 512.0,
+        "window_height": 512.0,
+        "pixel_width_m": 20.0,
+        "pixel_height_m": 20.0
+      },
+      "swir_read": {
+        "crs": "EPSG:32649",
+        "source_width": 5490,
+        "source_height": 5490,
+        "window_col_off": 2489.0,
+        "window_row_off": 2489.0,
+        "window_width": 512.0,
+        "window_height": 512.0,
+        "pixel_width_m": 40.0,
+        "pixel_height_m": 40.0
+      },
+      "scl_read": {
+        "crs": "EPSG:32649",
+        "source_width": 5490,
+        "source_height": 5490,
+        "window_col_off": 2489.0,
+        "window_row_off": 2489.0,
+        "window_width": 512.0,
+        "window_height": 512.0,
+        "pixel_width_m": 40.0,
+        "pixel_height_m": 40.0
+      }
+    }
+  },
+  "has_scl_mask": true,
+  "limitations": [
+    "This real-data case uses a center-window crop from public COG tiles, not a hand-drawn flood AOI.",
+    "The pre-flood scene is selected from an expanded pre-event window to reduce cloud cover; this improves data quality but increases the time gap before the flood event.",
+    "SCL cloud/shadow masking is included where available; residual cloud, haze, shadows, and urban spectral confusion may remain."
+  ]
+}
